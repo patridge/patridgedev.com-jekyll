@@ -35,6 +35,10 @@ If the problem continues, contact support with the details above.
 
 ## EmojiPuncher
 
+### Where can I buy EmojiPuncher?
+
+EmojiPuncher is available for iPhone on the [App Store](https://apps.apple.com/us/app/emojipuncher/id6819930933).
+
 ### How do I control my fighter?
 
 Tap to launch your fighter, or drag and fling its head. Its arms follow with physics-driven momentum and damage enemies when they collide.
